@@ -1,0 +1,32 @@
+# PDFs originales (muy grandes para git)
+4.2/*.pdf
+5.1/*.pdf
+4.2/**/*.pdf
+5.1/**/*.pdf
+
+# ZIP archives (muy grandes)
+*.zip
+
+# Carpeta MD original (reemplazada por MD V2)
+MD/
+
+# Archivos temporales
+*.tmp
+*.log
+~$*
+.~*
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Excel temp files
+~$*.xlsx
+~$*.xls
